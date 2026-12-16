@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+}
+#btn {
+    margin: 10px;
+    width: 10vw;
+    height: 7vh;
+    background-color: palegoldenrod;
+    border: 0.5px solid burlywood;
+    font-size: 1.5em;
+    text-shadow: 1px -1px 1px burlywood;
+    border-radius: 50%;
+}
+#score {
+    font-size: 1.2em;
+}
+#message {
+    display: inline;
+    font-size: 1.1em;
+}
+#output {
+    display: grid;
+    width: 88vw;
+    height: 84vh;
+    margin: auto;
+    padding: 0px;
+}
+#cell {
+    position: relative;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+.bet {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 30%;
+    left: 0px;
+    right: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    color: black;
+    background-color: yellow;
+    overflow: hidden;
+    border-radius: 50%;
+}
