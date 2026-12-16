@@ -64,7 +64,7 @@ function createBoard() {
         cell.bet = false;
         cell.addEventListener("click", e => {
             if (game.over) return;
-            if (game.winner) {
+            if (game.winner !== false) {
                 const winCell = game.elements[game.winner];
                 winCell.style.backgroundColor = game.styler[0];
                 winCell.style.color = game.styler[1];
@@ -79,6 +79,7 @@ function createBoard() {
                 if (index > -1) {
                     game.selected.splice(index, 1);
                 }
+                message.innerHTML = "Press Spin";
             } else {
                 if (game.coins <= 0) {
                     message.innerHTML = "Not enough coins to place another bet.";
@@ -89,6 +90,7 @@ function createBoard() {
                 cell.bet = true;
                 const bet = adder(cell, "div", "$");
                 bet.classList.add("bet");
+                message.innerHTML = "Press Spin";
             }
             btn.disabled = game.selected.length === 0;
             updateScore();
