@@ -18,7 +18,7 @@ body {
     font-style: italic;
     font-size: 1.2rem;
 }
-#score {
+#score, #btn {
     flex-shrink: 0;
 }
 #message {
@@ -27,7 +27,6 @@ body {
     line-height: 1.2em;
 }
 #btn {
-    flex-shrink: 0;
     width: 10vw;
     min-width: 80px;
     height: 60px;
