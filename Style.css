@@ -1,26 +1,42 @@
 * {
     box-sizing: border-box;
 }
+body {
+    background-color: green;
+}
+#topBar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 95vw;
+    height: 85px;
+    margin: 0 auto;
+}
+#score {
+    flex-shrink: 0;
+    font-size: 1.2rem;
+}
+#message {
+    flex: 1;
+    min-width: 0;
+    font-size: 1.2rem;
+    line-height: 1.2em;
+}
 #btn {
-    margin: 10px;
+    flex-shrink: 0;
     width: 10vw;
-    height: 7vh;
+    min-width: 80px;
+    height: 60px;
     background-color: palegoldenrod;
-    border: 0.5px solid burlywood;
-    font-size: 1.5em;
+    border: 1px solid burlywood;
+    font-size: 1.5rem;
+    box-shadow: 1px -1px 1px burlywood;
     text-shadow: 1px -1px 1px burlywood;
     border-radius: 50%;
 }
-#score {
-    font-size: 1.2em;
-}
-#message {
-    display: inline;
-    font-size: 1.1em;
-}
 #output {
     display: grid;
-    width: 88vw;
+    width: 90vw;
     height: 84vh;
     margin: auto;
     padding: 0px;

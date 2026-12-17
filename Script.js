@@ -1,7 +1,8 @@
 const gameArea = document.querySelector(".gamearea");
-const score = adder(gameArea, "div", "Coins: 50", "score");
-const btn = adder(gameArea, "button", "Spin", "btn");
-const message = adder(gameArea, "div", "Press Spin", "message");
+const topBar = adder(gameArea, "div", false, "topBar");
+const score = adder(topBar, "div", "Coins: 50", "score");
+const btn = adder(topBar, "button", "Spin", "btn");
+const message = adder(topBar, "div", "Press Spin", "message");
 const output = adder(gameArea, "div", "", "output");
 
 function adder(parent, eleType, html, id) {
@@ -45,7 +46,7 @@ function spinner() {
     if (game.coins <= 0) {
         game.over = true;
         btn.disabled = true;
-        message.innerHTML += " <b>Game Over! You are out of coins.</b>";
+        message.innerHTML += "<div><b>Game Over! You are out of coins.</b></div>";
     }
 }
 
