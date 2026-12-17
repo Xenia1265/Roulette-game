@@ -1,7 +1,7 @@
 const gameArea = document.querySelector(".gamearea");
 const topBar = adder(gameArea, "div", false, "topBar");
 const score = adder(topBar, "div", "Coins: 50", "score");
-const btn = adder(topBar, "button", "Spin", "btn");
+const btn = adder(topBar, "button", "SPIN", "btn");
 const message = adder(topBar, "div", "Press Spin", "message");
 const output = adder(gameArea, "div", "", "output");
 
